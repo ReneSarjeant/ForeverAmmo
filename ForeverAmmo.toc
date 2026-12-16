@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: ForeverAmmo
+## Notes: Loads the highest DPS compatible ammunition when empty.
+## Version: 1.1.0
+ForeverAmmo.lua
+
